@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PhishGuard | Phishing Awareness</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                PhishGuard
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#learn">Learn</a></li>
+                <li><a href="#examples">Examples</a></li>
+                <li><a href="#safety">Safety Tips</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="theme-toggle" class="theme-toggle"
+                    aria-label="Switch to light mode">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+
+                <a href="#quiz" class="nav-button">
+                    Test Your Knowledge
+                </a>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tag">
+                <i class="fa-solid fa-lock"></i>
+                CYBERSECURITY AWARENESS
+            </span>
+
+            <h1>
+                Think Before You Click.
+                <span>Stay Safe Online.</span>
+            </h1>
+
+            <p>
+                Learn how to identify phishing attacks, recognize suspicious
+                emails and protect yourself from online scams.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#learn" class="primary-btn">
+                    Start Learning
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#quiz" class="secondary-btn">
+                    Take the Quiz
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="security-card">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <h2>Stay Protected</h2>
+
+                <p>Think • Verify • Protect</p>
+
+                <div class="security-status">
+                    <span></span>
+                    Awareness is your best defense
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LEARNING SECTION -->
+    <section class="learn-section" id="learn">
+
+        <div class="section-heading">
+
+            <span>UNDERSTAND THE THREAT</span>
+
+            <h2>What is Phishing?</h2>
+
+            <p>
+                Phishing is a cyberattack where attackers pretend to be
+                trustworthy individuals or organizations to trick people
+                into revealing sensitive information.
+            </p>
+
+        </div>
+
+        <div class="cards-container">
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <h3>Email Phishing</h3>
+
+                <p>
+                    Fake emails designed to steal passwords,
+                    financial details or personal information.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-comment-sms"></i>
+
+                <h3>Smishing</h3>
+
+                <p>
+                    Fraudulent SMS messages containing suspicious
+                    links or requests for sensitive information.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <h3>Vishing</h3>
+
+                <p>
+                    Voice calls where attackers impersonate trusted
+                    organizations to obtain confidential information.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHISHING EMAIL EXAMPLE -->
+    <section class="examples-section" id="examples">
+
+        <div class="section-heading">
+
+            <span>LEARN TO IDENTIFY THREATS</span>
+
+            <h2>Spot the Warning Signs</h2>
+
+            <p>
+                Understand common signs of phishing attempts
+                through these educational examples.
+            </p>
+
+        </div>
+
+        <div class="example-box">
+
+            <div class="email-header">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <h3>Suspicious Email Example</h3>
+
+                <span class="warning-label">PHISHING EXAMPLE</span>
+
+            </div>
+
+            <div class="email-content">
+
+                <p>
+                    <strong>From:</strong>
+                    Security Alert &lt;unknown@example.invalid&gt;
+                </p>
+
+                <p>
+                    <strong>Subject:</strong>
+                    Urgent! Your Account Will Be Suspended
+                </p>
+
+                <hr>
+
+                <p>Hello User,</p>
+
+                <p>
+                    We noticed unusual activity on your account.
+                    Your account will be suspended unless you verify
+                    your details immediately.
+                </p>
+
+                <button class="fake-link" type="button" disabled>
+                    Verify Your Account (Example Only)
+                </button>
+
+                <p class="email-warning">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    Warning: Urgent language and requests to verify
+                    account details are common phishing indicators.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAKE WEBSITE DETECTION -->
+    <section class="website-section">
+
+        <div class="section-heading">
+
+            <span>THINK BEFORE YOU BROWSE</span>
+
+            <h2>How to Identify Fake Websites</h2>
+
+            <p>
+                Learn to recognize suspicious website characteristics
+                before sharing personal information.
+            </p>
+
+        </div>
+
+        <div class="cards-container">
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-globe"></i>
+
+                <h3>Check the Domain</h3>
+
+                <p>
+                    Look carefully for misspelled domain names,
+                    extra characters and misleading URLs.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <h3>Check HTTPS</h3>
+
+                <p>
+                    HTTPS encrypts connections, but it does not
+                    guarantee that a website is legitimate.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <h3>Look for Red Flags</h3>
+
+                <p>
+                    Be cautious of unexpected pop-ups, suspicious
+                    downloads and requests for sensitive information.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOCIAL ENGINEERING SECTION -->
+    <section class="social-section">
+
+        <div class="section-heading">
+
+            <span>UNDERSTAND ATTACKER TECHNIQUES</span>
+
+            <h2>Social Engineering Attacks</h2>
+
+            <p>
+                Social engineering manipulates people into revealing
+                confidential information or performing unsafe actions.
+            </p>
+
+        </div>
+
+        <div class="cards-container">
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-user-secret"></i>
+
+                <h3>Impersonation</h3>
+
+                <p>
+                    Attackers pretend to be trusted people,
+                    banks or company representatives.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <h3>Urgency and Fear</h3>
+
+                <p>
+                    Attackers create panic by claiming that an
+                    account will be blocked or an offer will expire.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-gift"></i>
+
+                <h3>Fake Rewards</h3>
+
+                <p>
+                    Fraudsters offer fake prizes, gifts or
+                    rewards to trick users into sharing information.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SAFETY TIPS SECTION -->
+    <section class="safety-section" id="safety">
+
+        <div class="section-heading">
+
+            <span>STAY CYBER SAFE</span>
+
+            <h2>Protect Yourself Online</h2>
+
+            <p>
+                Follow these simple practices to reduce
+                the risk of phishing attacks.
+            </p>
+
+        </div>
+
+        <div class="tips-container">
+
+            <div class="tip">
+
+                <i class="fa-solid fa-link"></i>
+
+                <div>
+                    <h3>Check Links</h3>
+                    <p>Inspect website addresses before clicking links.</p>
+                </div>
+
+            </div>
+
+            <div class="tip">
+
+                <i class="fa-solid fa-user-shield"></i>
+
+                <div>
+                    <h3>Verify the Sender</h3>
+                    <p>Check the sender's email address carefully.</p>
+                </div>
+
+            </div>
+
+            <div class="tip">
+
+                <i class="fa-solid fa-key"></i>
+
+                <div>
+                    <h3>Use Strong Passwords</h3>
+                    <p>Use unique passwords and enable MFA.</p>
+                </div>
+
+            </div>
+
+            <div class="tip">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <div>
+                    <h3>Avoid Suspicious Messages</h3>
+                    <p>Be careful with unexpected urgent requests.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTERACTIVE QUIZ -->
+    <section class="quiz-section" id="quiz">
+
+        <div class="section-heading">
+
+            <span>TEST YOUR KNOWLEDGE</span>
+
+            <h2>Phishing Awareness Quiz</h2>
+
+            <p>
+                Think you can identify phishing attempts?
+                Test your cybersecurity knowledge!
+            </p>
+
+        </div>
+
+        <div class="quiz-container">
+
+            <div id="quiz-content">
+
+                <h3 id="question">Loading question...</h3>
+
+                <div id="answer-buttons"></div>
+
+                <p id="feedback" aria-live="polite"></p>
+
+                <button id="next-button" class="primary-btn" hidden>
+                    Next Question
+                </button>
+
+            </div>
+
+            <div id="quiz-result" hidden>
+
+                <i class="fa-solid fa-trophy"></i>
+
+                <h2>Quiz Completed!</h2>
+
+                <p id="score"></p>
+
+                <button id="restart-button" class="primary-btn">
+                    Try Again
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            <i class="fa-solid fa-shield-halved"></i>
+            PhishGuard
+        </div>
+
+        <p>
+            Building awareness. Preventing phishing.
+            Creating a safer digital world.
+        </p>
+
+        <p class="copyright">
+            © 2026 PhishGuard | Cybersecurity Awareness Project
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
